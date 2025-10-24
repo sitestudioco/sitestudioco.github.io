@@ -47,7 +47,7 @@ const Hero = () => {
           className="uppercase tracking-widest font-medium text-orange-500"
           variants={fadeUp}
         >
-          MODERN STUDIO
+          Welcome to SiteStudioCo
         </motion.p>
 
         <motion.h1
@@ -65,16 +65,15 @@ const Hero = () => {
               animate="animate"
             />
           </span>
-          <br /> To Build Your
-          <br /> Dream Project.
+          <br /> Businesses Build, Grow,
+          <br /> And Scale Their Digital Presence.
         </motion.h1>
 
         <motion.p
           className="w-[80%] text-gray-400 leading-tight mt-4 mb-6"
           variants={fadeUp}
         >
-          Agency provides a full service range including technical skills,
-          design, and business understanding.
+          From stunning websites to reliable cloud infrastructure and creative brand designs — we've got everything covered to make your online journey effortless and impactful.
         </motion.p>
 
         <motion.div className="flex gap-6 pt-3" variants={fadeUp}>
