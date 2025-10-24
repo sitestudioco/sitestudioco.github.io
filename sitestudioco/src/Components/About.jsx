@@ -61,11 +61,11 @@ const About = () => {
           viewport={{ once: true, amount: 0.3 }}
         >
           <p className="uppercase tracking-widest font-semibold text-orange-500">
-            Web Development
+            About
           </p>
 
           <h1 className="text-5xl font-bold text-[#391400] leading-tight my-5">
-            Your website is often the first impression your audience gets — let's make it a great one.
+            An Experienced <br /> Designers Agency
           </h1>
 
           <motion.p
@@ -76,8 +76,7 @@ const About = () => {
             whileInView="visible"
             viewport={{ once: true }}
           >
-            We design and develop modern, responsive, and SEO-optimized websites that not only look amazing but also perform flawlessly across devices.
-            Whether you need a portfolio, eCommerce store, business website, or a complete web app — our experts deliver results that drive engagement and conversions.
+            We provide a full service range.
           </motion.p>
 
           <motion.p
@@ -88,6 +87,9 @@ const About = () => {
             whileInView="visible"
             viewport={{ once: true }}
           >
+            Understanding our clients’ vision is our top priority. Through active
+            collaboration and clear communication, we craft solutions that range
+            from sleek websites to robust web applications.
           </motion.p>
 
           <motion.div
